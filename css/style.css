@@ -1,0 +1,354 @@
+* {
+    box-sizing: border-box;
+}
+
+body,
+html {
+    min-height: 100%;
+    margin: 0;
+}
+
+img {
+    max-width: 90%;
+}
+
+.tulpen-one-regular {
+    font-family: "Tulpen One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1 {
+    font-family: "Tulpen One", sans-serif;
+    font-size: 100px;
+    font-weight: normal;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: "Tulpen One", sans-serif;
+    font-size: 50px;
+    font-weight: normal;
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    color: #FFF5B8;
+}
+
+.greyMain {
+    max-width: 500px;
+    height: 100%;
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#b8b8b8+0,848484+100 */
+    background: linear-gradient(to bottom, #b8b8b8 0%, #848484 100%);
+    /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+
+    align-self: center;
+    margin: auto;
+}
+
+.greyMainn {
+    max-width: 500px;
+    height: 100vh;
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#b8b8b8+0,848484+100 */
+    background: linear-gradient(to bottom, #b8b8b8 0%, #848484 100%);
+    /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+
+    align-self: center;
+    margin: auto;
+}
+
+.gold {
+    color: #FFF5B8;
+}
+
+body {
+    font-family: "Tulpen One", sans-serif;
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#4c4c4c+0,2b2b2b+43,131313+100 */
+    background: radial-gradient(ellipse at center, #4c4c4c 0%, #2b2b2b 43%, #131313 100%);
+    /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+}
+
+header {
+    padding: 40px 40px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border-bottom: double 4px;
+}
+
+.primary-nav {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 35px;
+}
+
+
+.primary-nav a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.textSnake {
+    padding: 40px;
+    padding-bottom: -10px;
+    margin-top: -10px;
+    text-align: center;
+}
+
+.snake {
+    max-width: 60%;
+}
+
+.window {
+    display: grid;
+    grid-template-columns: 4fr, 4fr;
+    grid-template-areas: "overlap-area";
+    align-items: center;
+    justify-items: center;
+}
+
+.gridItem {
+    grid-area: overlap-area;
+}
+
+.mainFrame {
+    display: grid;
+    margin: 20px;
+    margin-top: -50;
+    gap: 20px;
+    padding: 20px;
+    place-items: center;
+}
+
+.frame2a {
+    display: grid;
+    margin-top: 350px;
+    margin-right: 180px;
+}
+
+.frame2b {
+    display: grid;
+    margin-top: 350px;
+    margin-right: 180px;
+}
+
+.frame1a {
+    display: grid;
+    margin-top: 350px;
+    margin-left: 180px;
+}
+
+.frame1b {
+    display: grid;
+    margin-top: 350px;
+    margin-left: 180px;
+}
+
+.glimpse {
+    display: grid;
+    margin-top: -450px;
+    animation: rotationB 20s infinite linear;
+}
+
+.mWindow {
+    display: grid;
+    margin-top: -450px;
+    animation: rotationA 20s infinite linear;
+}
+
+
+@keyframes rotationA {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotationB {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+.p1 {
+    font-size: 20px;
+    text-align: left;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    padding-bottom: 50px;
+}
+
+.p1::first-letter {
+    font-size: 80px;
+    font-weight: bold;
+    color: #FFF5B8;
+    float: left;
+    margin-right: 0.1em;
+}
+
+.p2 {
+    font-size: 20px;
+    text-align: left;
+    margin-top: 0px;
+}
+
+.p3 {
+    font-size: 20px;
+    text-align: left;
+    margin-top: 0px;
+    padding-bottom: 40px;
+}
+
+
+.gridHalf {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.bigM {
+    display: grid;
+    grid-template-areas: "overlap";
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.fav-largeA {
+    grid-area: overlap;
+    grid-column: 3;
+    font-size: 300px;
+}
+
+.fav-largeB {
+    grid-area: overlap;
+    grid-column: 4;
+    font-size: 300px;
+    rotate: 90deg;
+    transform: translateY(-20px);
+    position: relative;
+    top: 129.5px;
+}
+
+.fav-largeC {
+    grid-area: overlap;
+    grid-column: 2;
+    font-size: 300px;
+    rotate: 270deg;
+    transform: translateY(-20px);
+    position: relative;
+    top: 129.5px;
+}
+
+.fav-largeD {
+    grid-area: overlap;
+    grid-column: 3;
+    font-size: 300px;
+    rotate: 180deg;
+    transform: translateY(-20px);
+    position: relative;
+    top: 239px;
+}
+
+
+.fav-smallA {
+    grid-area: overlap;
+    color: #FFF5B8;
+    grid-column: 3;
+    font-size: 150px;
+    position: relative;
+    top: 129.5px;
+}
+
+.fav-smallB {
+    grid-area: overlap;
+    color: #FFF5B8;
+    grid-column: 4;
+    font-size: 150px;
+    rotate: 90deg;
+    transform: translateY(115px);
+    position: relative;
+    top: 129.5px;
+}
+
+.fav-smallC {
+    grid-area: overlap;
+    color: #FFF5B8;
+    grid-column: 2;
+    font-size: 150px;
+    rotate: 270deg;
+    transform: translateY(115px);
+    position: relative;
+    top: 129.5px;
+}
+
+.fav-smallD {
+    grid-area: overlap;
+    color: #FFF5B8;
+    grid-column: 3;
+    font-size: 150px;
+    rotate: 180deg;
+    transform: translateY(-20px);
+    position: relative;
+    top: 110px;
+}
+
+.fav-angleA {
+    grid-area: overlap;
+    grid-column: 3;
+    font-size: 150px;
+    position: relative;
+    transform: rotate(45deg);
+    top: 100.5px;
+    left: 30px;
+}
+
+.fav-angleB {
+    grid-area: overlap;
+    grid-column: 4;
+    font-size: 150px;
+    rotate: 90deg;
+    transform: translateY(115px);
+    transform: rotate(45deg);
+    position: relative;
+    top: 159.5px;
+    right: 85px;
+}
+
+.fav-angleC {
+    grid-area: overlap;
+    grid-column: 2;
+    font-size: 150px;
+    rotate: 270deg;
+    transform: translateY(115px);
+    transform: rotate(45deg);
+    position: relative;
+    top: 100px;
+    left: 85px;
+}
+
+.fav-angleD {
+    grid-area: overlap;
+    grid-column: 3;
+    font-size: 150px;
+    rotate: 180deg;
+    transform: translateY(-20px);
+    transform: rotate(45deg);
+    position: relative;
+    top: 159.5px;
+    right: 30px;
+}
